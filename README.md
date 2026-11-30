@@ -57,6 +57,7 @@ We welcome contributions! Please see our [CONTRIBUTING.md](CONTRIBUTING.md) for 
 - [ypesok28](https://github.com/ypesok28)
 - [AayaanSayyad](https://github.com/AayaanSayyad)
 - [VaidikNadheria](https://github.com/VaidikNadheria)
+- [kjk9292](https://github.com/kjk9292)
 
 ## License
 
